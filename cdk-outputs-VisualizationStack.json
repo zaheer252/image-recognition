@@ -1,0 +1,11 @@
+{
+  "VisualizationStack": {
+    "GlueCrawlerName": "dynamodb-classifications-crawler",
+    "GlueDatabaseName": "recognitiondb",
+    "AthenaCatalogName": "recognitiondb",
+    "AthenaWorkgroupName": "dynamodb-visualization",
+    "QuickSightDataSourceId": "dynamodb-athena-datasource",
+    "SpillBucketName": "visualizationstack-athenaspillbucket587b84e5-oqac57mo8erq",
+    "AthenaResultsBucketName": "visualizationstack-athenaresultsbucket879938fa-eoyj83hjnuyb"
+  }
+}

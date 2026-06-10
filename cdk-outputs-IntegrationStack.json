@@ -1,0 +1,6 @@
+{
+  "IntegrationStack": {
+    "ExportsOutputRefrekognizedimagetopic58425D1526204F7A": "arn:aws:sns:eu-central-1:715840489033:IntegrationStack-rekognizedimagetopic58425D15-c3zWyHnJCmJD",
+    "XMLReceiverAPIEndpointFDED2115": "https://6cxtrmr6ca.execute-api.eu-central-1.amazonaws.com/prod/"
+  }
+}

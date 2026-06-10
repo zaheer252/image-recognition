@@ -1,0 +1,16 @@
+{
+  "APIStack": {
+    "RESTAPIEndpoint0F9F3858": "https://khshumptdc.execute-api.eu-central-1.amazonaws.com/prod/",
+    "ExportsOutputRefuploadedimagequeue43D6CD3DC3CB92B0": "https://sqs.eu-central-1.amazonaws.com/715840489033/APIStack-uploadedimagequeue43D6CD3D-Tz87jYxKfoU4",
+    "ExportsOutputFnGetAttuploadedimagequeue43D6CD3DArnCB5DD7AB": "arn:aws:sqs:eu-central-1:715840489033:APIStack-uploadedimagequeue43D6CD3D-Tz87jYxKfoU4"
+  },
+  "IntegrationStack": {
+    "ExportsOutputRefrekognizedimagetopic58425D1526204F7A": "arn:aws:sns:eu-central-1:715840489033:IntegrationStack-rekognizedimagetopic58425D15-c3zWyHnJCmJD",
+    "XMLReceiverAPIEndpointFDED2115": "https://6cxtrmr6ca.execute-api.eu-central-1.amazonaws.com/prod/"
+  },
+  "RekognitionStack": {
+    "RESTAPIEndpoint0F9F3858": "https://tdzk26r1e3.execute-api.eu-central-1.amazonaws.com/prod/",
+    "ClassificationsTableArn": "arn:aws:dynamodb:eu-central-1:715840489033:table/RekognitionStack-Classifications0C921F6C-1W27B4KV0AAI3",
+    "ClassificationsTableName": "RekognitionStack-Classifications0C921F6C-1W27B4KV0AAI3"
+  }
+}

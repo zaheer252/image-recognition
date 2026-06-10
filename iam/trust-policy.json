@@ -1,0 +1,32 @@
+{
+    "Version": "2008-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::715840489033:root"
+            },
+            "Action": "sts:AssumeRole",
+            "Condition": {
+                "Null": {
+                    "sts:ExternalId": "true"
+                }
+            }
+        },
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::715840489033:root"
+            },
+            "Action": "sts:TagSession"
+        },
+        {
+            "Sid": "AllowDeployerUserAssume",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::715840489033:user/zaheer"
+            },
+            "Action": "sts:AssumeRole"
+        }
+    ]
+}
