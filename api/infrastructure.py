@@ -25,7 +25,7 @@ class APIStack(Stack):
 
         # ── Resolve context values ─────────────────────────────────────────────
         asset_bucket_name = (
-            self.node.try_get_context("asset_bucket") or "cloudage-resources"
+            self.node.try_get_context("asset_bucket") or "ITPMedia-resources"
         )
         image_bucket_prefix = (
             self.node.try_get_context("image_bucket_prefix") or "sagemaker"
@@ -49,14 +49,14 @@ class APIStack(Stack):
             # and SNS separately after the SNS topic is created below.
             bucket = s3.Bucket.from_bucket_name(
                 self,
-                "CW-Cloudage-Images",
+                "CW-ITPMedia-Images",
                 image_bucket_name,
             )
         else:
             # Fresh account — create the bucket with all security settings.
             bucket = s3.Bucket(
                 self,
-                "CW-Cloudage-Images",
+                "CW-ITPMedia-Images",
                 bucket_name=image_bucket_name,
                 removal_policy=RemovalPolicy.RETAIN,
                 block_public_access=s3.BlockPublicAccess.BLOCK_ALL,
@@ -125,7 +125,7 @@ class APIStack(Stack):
             "REST_API",
             rest_api_name="Image Upload Service",
             cloud_watch_role=True,
-            description="Cloudage - upload image service.",
+            description="ITPMedia - upload image service.",
             deploy_options=apigateway.StageOptions(
                 logging_level=apigateway.MethodLoggingLevel.INFO,
                 metrics_enabled=True,

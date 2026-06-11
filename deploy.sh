@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# deploy.sh — Cloudage Image Rekognition Project
+# deploy.sh — ITPMedia Image Rekognition Project
 # Deploys all 4 CDK stacks in dependency order with error handling.
 #
 # Usage:
@@ -238,7 +238,7 @@ ensure_asset_bucket() {
 import json
 with open('cdk.json') as f:
     data = json.load(f)
-print(data.get('context', {}).get('asset_bucket', 'cloudage-resources'))
+print(data.get('context', {}).get('asset_bucket', 'ITPMedia-resources'))
 ")
 
   # Check if the bucket exists
@@ -250,12 +250,12 @@ print(data.get('context', {}).get('asset_bucket', 'cloudage-resources'))
     # Generate a unique bucket name with a random 3-digit suffix
     local suffix
     suffix=$(python3 -c "import random; print(random.randint(100, 999))")
-    local new_bucket="cloudage-resources-${suffix}"
+    local new_bucket="ITPMedia-resources-${suffix}"
 
     # Keep trying until we find an available name
     while aws s3 ls "s3://${new_bucket}" --profile "${PROFILE}" &>/dev/null 2>&1; do
       suffix=$(python3 -c "import random; print(random.randint(100, 999))")
-      new_bucket="cloudage-resources-${suffix}"
+      new_bucket="ITPMedia-resources-${suffix}"
     done
 
     log_info "Creating bucket: s3://${new_bucket} in ${REGION}..."
@@ -518,7 +518,7 @@ print_outputs() {
 main() {
   echo ""
   echo -e "${BOLD}╔══════════════════════════════════════════════════════╗${NC}"
-  echo -e "${BOLD}║   Cloudage Image Rekognition — CDK Deploy Script     ║${NC}"
+  echo -e "${BOLD}║   ITPMedia Image Rekognition — CDK Deploy Script     ║${NC}"
   echo -e "${BOLD}║   Account: ${ACCOUNT_ID}  Region: ${REGION}       ║${NC}"
   echo -e "${BOLD}╚══════════════════════════════════════════════════════╝${NC}"
   echo ""

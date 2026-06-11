@@ -172,7 +172,7 @@ class RekognitionStack(Stack):
             "REST_API",
             rest_api_name="List Images Service",
             cloud_watch_role=True,
-            description="Cloudage - list images recognized service.",
+            description="ITPMedia - list images recognized service.",
             deploy_options=apigateway.StageOptions(
                 logging_level=apigateway.MethodLoggingLevel.INFO,
                 metrics_enabled=True,

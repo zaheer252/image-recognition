@@ -16,7 +16,7 @@
     ]
   },
   "context": {
-    "asset_bucket": "cloudage-resources-757",
+    "asset_bucket": "ITPMedia-resources-757",
     "image_bucket_prefix": "sagemaker",
     "layer_zip_key": "requests_layer3_11.zip",
     "quicksight_user": "zaheer",

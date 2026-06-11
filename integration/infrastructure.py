@@ -21,7 +21,7 @@ class IntegrationStack(Stack):
 
         # ── Resolve context values ─────────────────────────────────────────────
         asset_bucket_name = (
-            self.node.try_get_context("asset_bucket") or "cloudage-resources"
+            self.node.try_get_context("asset_bucket") or "ITPMedia-resources"
         )
         layer_zip_key = (
             self.node.try_get_context("layer_zip_key") or "requests_layer3_11.zip"

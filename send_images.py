@@ -154,7 +154,7 @@ def main():
 
     print()
     print("╔══════════════════════════════════════════════════════╗")
-    print("║   Cloudage — Vehicle Image Pipeline                  ║")
+    print("║   ITPMedia — Vehicle Image Pipeline                  ║")
     print("╚══════════════════════════════════════════════════════╝")
     print()
 

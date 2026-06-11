@@ -29,7 +29,7 @@ def get_file_from_url(url):
         requests.exceptions.RequestException: If the download fails
     """
     try:
-        response = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; CloudageBot/1.0)"}, timeout=10)
+        response = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; ITPMediaBot/1.0)"}, timeout=10)
         response.raise_for_status()
         return response.content
     except requests.exceptions.RequestException as e:

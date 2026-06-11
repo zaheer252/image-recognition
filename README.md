@@ -1,4 +1,4 @@
-# Cloudage Image Rekognition
+# ITPMedia Image Rekognition
 
 An AWS-based image processing pipeline built with Python and AWS CDK. The system accepts image URLs via a REST API, runs Amazon Rekognition label detection on each image, persists the results in DynamoDB, forwards them as XML to a downstream endpoint, and visualises the data in Amazon QuickSight via Athena federated queries.
 
@@ -143,7 +143,7 @@ Configured in `cdk.json`. Override at deploy time with `-c key=value`.
 
 | Key | Default | Purpose |
 |-----|---------|---------|
-| `asset_bucket` | `cloudage-resources-715` | S3 bucket holding the Lambda layer zip |
+| `asset_bucket` | `ITPMedia-resources-715` | S3 bucket holding the Lambda layer zip |
 | `image_bucket_prefix` | `sagemaker` | Prefix for the image bucket (`<prefix>-<region>-<account>`) |
 | `layer_zip_key` | `requests_layer3_11.zip` | S3 key for the requests layer |
 | `quicksight_user` | `zaheer` | QuickSight username for data source ownership |
